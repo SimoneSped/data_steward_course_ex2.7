@@ -1,5 +1,8 @@
 # data_steward_course_ex2.7
-My solution for the Data Steward Course Exercise 2.7 @ University of Vienna. This is the Python Project turned in for the previous bit of Module 2, now turned also into a repository.
+My solution for the Data Steward Course Exercise 2.7 @ University of Vienna. 
+
+## Context
+This is the Python Project turned in for the previous bit of Module 2, now turned also into a repository. The aim of the project was to show how data stewards should also be familiar with file that are not properly formated and suggest solutions that improve interoperability.
 
 Here's a quick README to understand where to find everything for this exercise and in which order to explore the files - if you are interested in it:
 
